@@ -1,0 +1,41 @@
+PROJECT SETUP STEP
+
+1. Delete any already created enviroment like (venv )
+
+2. create a new virtual environment
+
+    python -m venv venv   or python3 -m venv venv
+
+3. acitvate your new virtual environment
+
+    venv\Script\Activate   or source venv/bin/Activate
+
+4. install packages
+
+    pip install -r requirements.txt
+
+
+
+5. run check_network.py to know your ROUTER IP
+
+    python check_network.py    or python3 check_network.py
+
+    copy the Router/Gateway data to the env file 
+
+
+6. run main file
+
+    python run.py  or python3 run.py
+
+
+
+
+#run in terminal - for creating databases if updated
+
+python -c "
+from app import create_app, db
+app = create_app()
+with app.app_context():
+    db.create_all()
+    print('All tables created successfully!')
+"

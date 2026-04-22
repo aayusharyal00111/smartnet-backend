@@ -1,0 +1,79 @@
+# Flask
+FLASK_ENV=development
+SECRET_KEY=this_is_very_SECRET_KEy_199
+
+# Database
+DATABASE_URL=sqlite:///network_monitor.db
+
+# Router / Network   (enter  actual router ip address - Router/Gateway from running check_network.py)
+ROUTER_IP=192.168.1.254 
+LOCAL_NETWORK=192.168.1.0/24
+
+# Scheduler intervals (seconds)
+ROUTER_CHECK_INTERVAL=30       # 30 second
+DEVICE_SCAN_INTERVAL=60       # 1 minutes
+SPEED_TEST_INTERVAL=180       # 3 hour
+
+# Alert thresholds
+BANDWIDTH_THRESHOLD_MBPS=80
+LATENCY_THRESHOLD_MS=200
+
+# Email (SMTP)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+
+
+SMTP_USERNAME=aayusharyal0613@gmail.com
+SMTP_PASSWORD=cwcr riix cvkt rfhb
+ALERT_EMAIL_TO=shinchannahara4ku@gmail.com
+
+
+# Auth
+JWT_SECRET_KEY=this-Is-Very_SecreT_keY_2109
+
+
+
+#supabase
+db_pass = L6KAisW7nTlB1REs
+SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF6c3lxampmZGdxeHNoeXFncWFqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ4ODQ3ODgsImV4cCI6MjA5MDQ2MDc4OH0.7cGZsTACZA5YRLb4O1msb2WjjGsDck0DAZV8ngvklsY 
+
+
+
+
+
+#new
+
+
+# ── Supabase ──────────────────────────────────────────────
+
+SUPABASE_URL=https://azsyqjjfdgqxshyqgqaj.supabase.co
+SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF6c3lxampmZGdxeHNoeXFncWFqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ4ODQ3ODgsImV4cCI6MjA5MDQ2MDc4OH0.7cGZsTACZA5YRLb4O1msb2WjjGsDck0DAZV8ngvklsY 
+
+# service_role key — NEVER expose this in frontend (backend only)
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF6c3lxampmZGdxeHNoeXFncWFqIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NDg4NDc4OCwiZXhwIjoyMDkwNDYwNzg4fQ.Oaaove50DVxNx1NRuSUhswCqM95R4r1TVy8vxge7vLo
+
+# ── Flask Database ────────────────────────────────────────
+
+DATABASE_URL=postgresql://postgres:L6KAisW7nTlB1REs@db.azsyqjjfdgqxshyqgqaj.supabase.co:5432/postgres
+
+# ── Flask ─────────────────────────────────────────────────
+FLASK_ENV=production
+SECRET_KEY=your-random-secret-key-here
+
+# ── Scanner ───────────────────────────────────────────────
+# Network CIDR to scan (your local subnet)
+NETWORK_CIDR=192.168.1.0/24
+
+# How often to scan (seconds)
+SCAN_INTERVAL_SECONDS=30
+
+
+
+
+# bandwidth track
+# Windows: "Ethernet" or "Wi-Fi"
+# Linux: "eth0", "wlan0", etc.
+NETWORK_INTERFACE=wlan0
+
+
+
